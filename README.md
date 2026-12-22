@@ -1,3 +1,6 @@
+
+The following README was generated using Claude to help me understand what steps I need to take to create a working system.
+
 # Project 1: Linear regression from scratch
 
 **Goal:** predict a house's sale price from a few features, using gradient
