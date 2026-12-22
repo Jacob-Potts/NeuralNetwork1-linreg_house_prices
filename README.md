@@ -90,7 +90,7 @@ If you're stuck, `print(something.shape)` is your best friend.
 
 ## What I learned (fill this in when you're done)
 1. position of : either at the front or back determins where you take the data from, and also changes the size of the amount you grab, with : at the front taking the amount specified with : at the end taking the rest
-2.
-3.
-4.
-5.
+2. If you increase the number of weights you have and also have the new weights non-linear, you can more closley model how a real world house price works rather than a linear one that does not make since for most cases.
+3. The Bias you add is essentialy the the shift you make when you are standardizing your data to 1 with mean 0. I belive in this case it was the average house price being 180,390
+4. A smaller lr shifts your line less meaning you will need more trials in order to get it to the correct position. If the lr is to high however it causes the line to move to much and we will never be able to get a precise enough answer. We need something inbetween for the number of lr and the number of trials in order to get an accurate enough reading in a quick enough time.
+5. The first few hundred trials moves the line really fast towards the correct line, and then it barely moves after that. So if you train past a point, the data will not improve like it did as much near the start.
