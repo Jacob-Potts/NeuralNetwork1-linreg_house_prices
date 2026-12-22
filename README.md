@@ -86,7 +86,7 @@ If you're stuck, `print(something.shape)` is your best friend.
   something, so the model stays simpler. Its gradient adds `2 * lam * w`.
   Don't regularize `b`.
 
----
+---![alt text](image.png)
 
 ## What I learned (fill this in when you're done)
 1. position of : either at the front or back determins where you take the data from, and also changes the size of the amount you grab, with : at the front taking the amount specified with : at the end taking the rest
