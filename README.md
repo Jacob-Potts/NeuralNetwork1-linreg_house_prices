@@ -1,5 +1,5 @@
 
-The following README was generated using Claude to help me understand what steps I need to take to create a working system.
+The following README was generated using Claude to help me understand what steps I need to take to create a working system. Then end contains 5 things I learned doing this excusize. 
 
 # Project 1: Linear regression from scratch
 
